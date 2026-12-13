@@ -23,6 +23,9 @@
 .artwork figcaption span { flex-shrink: 0; }
 .comic-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .artwork .artwork-portrait { max-width: 680px; margin-inline: auto; }
+.alternate-view { margin-top: 28px; }
+.alternate-view summary { padding-block: 12px; cursor: pointer; font-size: 1rem; text-decoration: underline; text-underline-offset: 5px; }
+.alternate-view[open] summary { margin-bottom: 16px; }
 .art-closing { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-top: 64px; padding: 30px 0 64px; border-top: 1px solid var(--line); }
 .art-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; font-size: .875rem; }
 .art-lightbox { width: min(1200px, 94vw); max-width: none; max-height: 94dvh; padding: 20px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }

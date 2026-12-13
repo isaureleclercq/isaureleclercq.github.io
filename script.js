@@ -74,7 +74,7 @@
     }
     const meta = document.createElement('span');
     meta.className = 'project-meta';
-    meta.textContent = [project.category, project.year].filter(Boolean).join(' · ');
+    meta.textContent = [project.category, project.date || project.year].filter(Boolean).join(' · ');
     caption.append(details, meta);
     article.append(cover, caption);
     return article;

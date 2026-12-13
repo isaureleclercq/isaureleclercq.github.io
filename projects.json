@@ -19,7 +19,8 @@
     "id": "house-renovation",
     "coverWidth": 920,
     "coverHeight": 550,
-    "featured": true
+    "featured": true,
+    "date": "February–May 2026"
   },
   {
     "title": "Opéra Garnier, Paris",
@@ -40,7 +41,71 @@
     "id": "opera-garnier",
     "featureCover": "assets/drawings/architectural-study.webp",
     "featureWidth": 2400,
-    "featureHeight": 1905
+    "featureHeight": 1905,
+    "date": "November 2025"
+  },
+  {
+    "id": "head-studies",
+    "title": "Head studies",
+    "category": "Sketchbook · Pencil",
+    "description": "Pencil studies of head shapes, proportions, and shading from different angles.",
+    "cover": "assets/drawings/head-studies-thumb.webp",
+    "coverAlt": "Rows of pencil head studies with construction lines, shading, and handwritten practice notes.",
+    "coverFit": "contain",
+    "coverWidth": 720,
+    "coverHeight": 960,
+    "url": "projects/hand-drawn-art.html#head-studies",
+    "links": [
+      {
+        "label": "View the drawings",
+        "url": "projects/hand-drawn-art.html#head-studies"
+      }
+    ],
+    "featureCover": "assets/drawings/head-studies.webp",
+    "featureWidth": 1800,
+    "featureHeight": 2400
+  },
+  {
+    "id": "portrait-studies",
+    "title": "Portrait studies",
+    "category": "Sketchbook · Pencil",
+    "description": "Pencil portraits drawn from image references, with notes from each practice session.",
+    "cover": "assets/drawings/portrait-studies-thumb.webp",
+    "coverAlt": "A sketchbook page of pencil portraits with different hairstyles, facial features, and shaded expressions.",
+    "coverFit": "contain",
+    "coverWidth": 960,
+    "coverHeight": 720,
+    "url": "projects/hand-drawn-art.html#portrait-studies",
+    "links": [
+      {
+        "label": "View the drawings",
+        "url": "projects/hand-drawn-art.html#portrait-studies"
+      }
+    ],
+    "featureCover": "assets/drawings/portrait-studies.webp",
+    "featureWidth": 2400,
+    "featureHeight": 1800
+  },
+  {
+    "id": "perspective-studies",
+    "title": "Perspective studies",
+    "category": "Sketchbook · Pencil",
+    "description": "Drawings of interiors, a lighthouse, a boardwalk, and a canal, with perspective lines.",
+    "cover": "assets/drawings/perspective-studies-thumb.webp",
+    "coverAlt": "Six pencil scenes showing a train interior, a lighthouse, a boardwalk, a landscape, a hallway, and a canal.",
+    "coverFit": "contain",
+    "coverWidth": 720,
+    "coverHeight": 960,
+    "url": "projects/hand-drawn-art.html#perspective-studies",
+    "links": [
+      {
+        "label": "View the drawings",
+        "url": "projects/hand-drawn-art.html#perspective-studies"
+      }
+    ],
+    "featureCover": "assets/drawings/perspective-studies.webp",
+    "featureWidth": 1800,
+    "featureHeight": 2400
   },
   {
     "title": "June sketchbook",
@@ -82,7 +147,8 @@
     "id": "school-comic",
     "featureCover": "assets/drawings/school-comic-1.webp",
     "featureWidth": 1735,
-    "featureHeight": 2400
+    "featureHeight": 2400,
+    "date": "April 2025"
   },
   {
     "title": "Cat studies",
@@ -103,6 +169,7 @@
     "id": "cat-studies",
     "featureCover": "assets/drawings/cat-studies.webp",
     "featureWidth": 1591,
-    "featureHeight": 2400
+    "featureHeight": 2400,
+    "date": "June–November 2025"
   }
 ]

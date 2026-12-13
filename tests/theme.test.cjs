@@ -144,6 +144,17 @@ test('the published configuration and static fallback both put House renovation 
   const firstTitle = html.match(/<h2 class="project-title"><a[^>]*>([^<]+)/);
   assert.equal(firstTitle[1], 'House renovation');
 });
+test('project dates support month ranges, older year values, and undated work', async () => {
+  const { nodes } = await load({ projects: [
+    { title: 'Dated work', category: 'Drawing', date: 'June–November 2025', year: '2025' },
+    { title: 'Year only', category: 'Model', year: '2026' },
+    { title: 'Undated work', category: 'Sketchbook' }
+  ] });
+  const cards = [...nodes['[data-featured-project]'].children, ...nodes['[data-project-grid]'].children];
+  assert.deepEqual(cards.map(card => card.children[1].children[1].textContent), [
+    'Drawing · June–November 2025', 'Model · 2026', 'Sketchbook'
+  ]);
+});
 test('every page loads the shared tokens and configuration before its behavior', () => {
   for (const path of ['index.html', 'projects/hand-drawn-art.html', 'projects/house-renovation.html', 'course/index.html']) {
     const html = read(path);

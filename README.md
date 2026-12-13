@@ -57,6 +57,8 @@ Add an object to the array in `projects.json`:
 
 Only `title` is required. Give each project a unique `id` if you want to select it as the featured project. `cover` is optional; when omitted, a typographic cover uses `mark` and the selected theme. `url` makes the cover and title clickable. Local project links stay in the same tab; external links open in a new tab. `links` can hold a live demo, case study, or a Google Drive share link. Check Drive sharing settings before adding a link you want visitors to open.
 
+Use `date` for a confirmed month or date range, such as `"February–May 2026"`; it appears beside the category. The older `year` property still works when `date` is absent. Current dates come from the owner's project notes. Leave undated work blank, and keep dates in the homepage fallback and project-page headings or facts in sync.
+
 The theme selects the lead project by `id`; `site.json` can override that choice with `featuredProject`. If that ID is unavailable, a project with `featured: true` is used, then the first project. The selected project appears once, followed by the remaining projects in JSON order.
 
 For Adobe work, export a web-ready cover image into `assets/` and reference it with `cover`. Keep the editable source in your Adobe app or Drive; avoid uploading large working files to the website.
@@ -65,9 +67,9 @@ For drawings that should stay uncropped, set `coverFit` to `"contain"`. Optional
 
 ## Hand drawn artwork
 
-Four artwork entries in `projects.json` link to `projects/hand-drawn-art.html`: the Opéra Garnier in Paris, a two-page school comic, a June sketchbook spread, and cat studies. The gallery includes all five scanned pages, with upright WebP images, click-to-enlarge views, and links to the four original PDFs. On phones the comic pages stack in reading order. Image and PDF links also work without JavaScript; the enlarged view supports Escape, a Close button, and a full-size image link.
+Seven artwork entries in `projects.json` link to `projects/hand-drawn-art.html`: the Opéra Garnier in Paris, head studies, portrait studies, perspective studies, a two-page school comic, a June sketchbook spread, and cat studies. The gallery includes all five scanned pages and four sketchbook photographs, with upright WebP images, click-to-enlarge views, and links to the four original PDFs. The perspective-study page has two photographs, with the second available in an expandable section. On phones the comic pages stack in reading order. Image and PDF links also work without JavaScript; the enlarged view supports Escape, a Close button, and a full-size image link.
 
-The web images and original scans live in `assets/drawings/`. The PDFs were supplied in `~/Documents/isaure/portfolio`; their original filenames are mapped in `assets/README.md`. Artwork titles are descriptive labels. No dates are inferred from scan filenames.
+The web images and original scans live in `assets/drawings/`. The PDFs were supplied in `~/Documents/isaure/portfolio`, and the sketchbook photographs in `~/Documents/photosdesketchbookcroquis/`; their original filenames are mapped in `assets/README.md`. Artwork titles are descriptive labels. No dates are inferred from filenames.
 
 ## House renovation showcase
 
