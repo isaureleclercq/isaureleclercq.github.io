@@ -20,7 +20,7 @@
     "coverWidth": 920,
     "coverHeight": 550,
     "featured": true,
-    "date": "February–May 2026"
+    "date": "May 2026"
   },
   {
     "title": "Opéra Garnier, Paris",
@@ -63,7 +63,8 @@
     ],
     "featureCover": "assets/drawings/head-studies.webp",
     "featureWidth": 1800,
-    "featureHeight": 2400
+    "featureHeight": 2400,
+    "date": "November 2026"
   },
   {
     "id": "portrait-studies",
@@ -84,7 +85,8 @@
     ],
     "featureCover": "assets/drawings/portrait-studies.webp",
     "featureWidth": 2400,
-    "featureHeight": 1800
+    "featureHeight": 1800,
+    "date": "November 2026"
   },
   {
     "id": "perspective-studies",
@@ -148,7 +150,7 @@
     "featureCover": "assets/drawings/school-comic-1.webp",
     "featureWidth": 1735,
     "featureHeight": 2400,
-    "date": "April 2025"
+    "date": "April 2024"
   },
   {
     "title": "Cat studies",
@@ -170,6 +172,6 @@
     "featureCover": "assets/drawings/cat-studies.webp",
     "featureWidth": 1591,
     "featureHeight": 2400,
-    "date": "June–November 2025"
+    "date": "November 2025"
   }
 ]
